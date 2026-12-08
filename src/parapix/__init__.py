@@ -1,0 +1,24 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+__version__ = "0.6.0"
+
+from .prereg import content_hash, data_fingerprint
+from .plain import (
+    PLAIN_VERDICT_VERSION,
+    THRESHOLDS,
+    VerdictState,
+    VerdictReport,
+    plain_verdict,
+    render,
+)
+
+__all__ = [
+    "__version__",
+    "content_hash",
+    "data_fingerprint",
+    "PLAIN_VERDICT_VERSION",
+    "THRESHOLDS",
+    "VerdictState",
+    "VerdictReport",
+    "plain_verdict",
+    "render",
+]

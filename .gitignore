@@ -1,0 +1,10 @@
+data/
+results/*.json
+*.csv
+.env
+*.key
+.venv/
+__pycache__/
+*.egg-info/
+build/
+dist/
